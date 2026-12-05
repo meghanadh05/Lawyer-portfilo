@@ -99,7 +99,7 @@
 .contact-redesign .contact-field.full{grid-column:1/-1}
 .contact-redesign .contact-field>span{display:block;margin-bottom:6px;color:#8a8a87;font-size:14px;transition:color .2s}
 .contact-redesign .contact-field:focus-within>span{color:#fff}
-.contact-redesign .contact-panel input:not([type=radio]),.contact-redesign .contact-panel textarea{
+.contact-redesign .contact-panel input:not([type=radio]):not([type=checkbox]),.contact-redesign .contact-panel textarea,.contact-redesign .contact-panel select{
   display:block;
   width:100%;
   padding:10px 0 12px;
@@ -113,9 +113,15 @@
   transition:border-color .25s;
 }
 .contact-redesign .contact-panel textarea{min-height:112px;line-height:1.55;resize:vertical}
+.contact-redesign .contact-panel select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#fff 50%),linear-gradient(135deg,#fff 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat}
 .contact-redesign .contact-panel input::placeholder,.contact-redesign .contact-panel textarea::placeholder{color:#55554f}
 .contact-redesign .contact-panel input:focus,.contact-redesign .contact-panel textarea:focus{border-color:#c9d8ff}
 .contact-redesign .contact-panel input:user-invalid{border-color:#ff8f8f}
+.contact-redesign .contact-consent{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;margin:0 0 18px;color:#bbb;font-size:14px;line-height:1.55}
+.contact-redesign .contact-consent input{width:18px;height:18px;margin-top:2px;accent-color:#fff}
+.contact-redesign .contact-consent a{text-decoration:underline;text-underline-offset:3px}
+.contact-redesign .contact-warning{margin:0 0 20px;padding:12px 14px;border:1px solid #353535;color:#bdbdb7;font-size:13px;line-height:1.55}
+.contact-redesign .contact-direct p{margin:0;color:#0a0a0a;font-size:16px;line-height:1.55}
 .contact-redesign .contact-goal-label{display:block;margin-bottom:14px;color:#8a8a87;font-size:14px}
 .contact-redesign .contact-chips{display:flex;flex-wrap:wrap;gap:10px}
 .contact-redesign .contact-chips label{position:relative;cursor:pointer}

@@ -43,21 +43,20 @@ export default function Footer() {
     <div className="footer-info">
       <div className="footer-brand">
         <a href="#top" className="footer-text-logo" aria-label={`${SITE.name} home`}><span>Your</span><i>&amp;</i><span>Firm</span></a>
-        <p>Clear counsel for the decisions that matter.</p>
+        <p>Professional information only. Not advertising or solicitation.</p>
       </div>
       <nav className="footer-column" aria-label="Footer navigation">
         <h3>Explore</h3>
         <ul>
-          <li><a href="#solutions">Practice areas</a></li>
-          <li><a href="#process">Approach</a></li>
-          <li><a href="#about">The firm</a></li>
+          <li><a href="#solutions">Areas of practice</a></li>
+          <li><a href="#about">Professional details</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
       <div className="footer-column footer-elsewhere">
         <h3>Legal</h3>
         <ul>
-          <li><span>Privacy</span></li>
+          <li><a href="/privacy/">Privacy notice</a></li>
           <li><span>Terms of use</span></li>
           <li><a href={`mailto:${SITE.email}`}>Email the firm</a></li>
         </ul>
@@ -68,7 +67,7 @@ export default function Footer() {
 
     <div className="footer-base">
       <span>© 2026 {SITE.name}</span>
-      <span>Information on this site is general and is not legal advice.</span>
+      <span>General information only · No solicitation · No lawyer-client relationship.</span>
       <button type="button" onClick={scrollToTop}>
         Back to top
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>

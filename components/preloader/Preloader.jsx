@@ -52,8 +52,8 @@ export default function Preloader() {
         site.inert = false
         site.removeAttribute('aria-hidden')
       }
-      window.__iqlPreloaderDone = true
-      root.dispatchEvent(new CustomEvent('iql:preloader-complete', { bubbles: true }))
+      window.__lawPortfolioPreloaderDone = true
+      root.dispatchEvent(new CustomEvent('law-portfolio:preloader-complete', { bubbles: true }))
     }
 
     if (reduced) {

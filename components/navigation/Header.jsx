@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { SITE } from '../config'
 
-const links = [['Practice areas', '#solutions'], ['Approach', '#process'], ['Experience', '#work'], ['Firm', '#about']]
+const links = [['Areas of practice', '#solutions'], ['Professional details', '#about']]
 let scrollFrame = 0
 
 function scrollToSection(event) {
@@ -46,7 +46,7 @@ export default function Header() {
     <button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}><span/><span/></button>
     <nav className={open ? 'nav-open' : ''} aria-label="Main navigation">
       {links.map(([label, href]) => <a key={href} href={href} onClick={(event) => { setOpen(false); scrollToSection(event) }}>{label}</a>)}
-      <a className="nav-cta" href="#contact" onClick={(event) => { setOpen(false); scrollToSection(event) }}>Request consultation <span>↗</span></a>
+      <a className="nav-cta" href="#contact" onClick={(event) => { setOpen(false); scrollToSection(event) }}>Contact information <span>↗</span></a>
     </nav>
   </header>
 }

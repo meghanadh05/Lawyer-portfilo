@@ -13,6 +13,6 @@ export default function MobileBar() {
     return () => io.disconnect()
   }, [])
   return <div className={`mobile-bar${hide ? ' is-hidden' : ''}`}>
-    <a className="mb-cta" href="#contact">Request consultation <span>→</span></a>
+    <a className="mb-cta" href="#contact">Contact information <span>→</span></a>
   </div>
 }

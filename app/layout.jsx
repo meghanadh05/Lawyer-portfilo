@@ -11,12 +11,13 @@ import './contact.css'
 import './product-vision.css'
 import './typography.css'
 import './viewport.css'
+import './compliance.css'
 import Preloader from '../components/preloader/Preloader'
 import '../components/preloader/preloader.css'
 
 export const metadata = {
-  title: 'Your Law Firm — Clear counsel. Considered strategy.',
-  description: 'A reusable lawyer portfolio template for practical legal counsel, advisory services, contracts, disputes and resolution.',
+  title: 'Your Law Firm — Professional information',
+  description: 'Professional particulars, areas of practice, and contact information.',
 }
 
 export default function RootLayout({ children }) {

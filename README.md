@@ -1,6 +1,6 @@
 # Lawyer Portfolio Template
 
-Reusable Next.js portfolio template for a law firm or independent legal practice.
+Reusable, compliance-first Next.js professional-information template for an Indian advocate or legal practice.
 
 ```bash
 npm install
@@ -8,28 +8,32 @@ npm run dev      # http://localhost:3000
 npm run build
 ```
 
+## Before you customize
+
+- Read `COMPLIANCE.md`. This template is a technical starting point, not a legal approval.
+- Obtain review against the Bar Council of India Rules and the current position of the relevant State Bar Council before publication.
+- Complete every placeholder in `components/config.js`; do not publish placeholder or unverified particulars.
+- Confirm any required Bar Council intimation or approval procedure.
+
 ## Customize the template
 
-- Update the firm name, tagline, and email in `components/config.js`.
+- Update only permitted professional particulars in `components/config.js`.
 - Replace the placeholder wordmarks in the header, footer, and preloader.
-- Review all practice-area, experience, and contact copy before publishing.
-- Replace the sample images in `public/images/` with licensed firm imagery.
+- Review every area-of-practice and contact statement before publishing.
+- Use only licensed imagery and fonts and obtain consent for identifiable professional photographs.
 
-## Add your 3 matters or projects
-Edit `components/sections/projects.js` and replace the placeholder text in each of the 3 entries
-(type, title, summary, problem, solution, outcome, tags; optional image and link).
-Put images in `public/projects/` and reference them as `/projects/name.png`.
+## General-enquiry form
 
-## Contact form email
-The contact form sends submissions through Web3Forms. Create an access key at [web3forms.com](https://web3forms.com/), copy `.env.example` to `.env.local`, and set `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` to your key. Restart the dev server after adding it. The access key is intended for use in the browser by Web3Forms.
+The optional form sends submissions through Web3Forms. Before enabling it, review the provider, update the privacy notice, set and enforce a retention period, and confirm the deployment's data flows. Then create an access key, copy `.env.example` to `.env.local`, and set `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`.
 
 ## Project structure
-- `components/three/Network.jsx` and `labels.js`: the 3D business network and its node labels
-- `components/sections/Problem.jsx`, `Solutions.jsx`, `Work.jsx`, `WhyIQL.jsx`: primary page sections
-- `app/sections-v2.css`: styles for those sections, plus the site-wide headline font, grain and node-mark motif
 
+- `components/compliance/DisclaimerGate.jsx`: entry notice and acknowledgement.
+- `components/sections/Solutions.jsx`, `WhyIQL.jsx`, `Contact.jsx`: professional particulars and general-enquiry UI.
+- `app/privacy/page.jsx`: privacy-notice template.
+- `COMPLIANCE.md`: pre-publication checklist and primary sources.
 
 ## Branches
 
 - `main`: reusable template with no individual lawyer's details.
-- Client-specific branches may customize branding and contact information.
+- Client-specific branches customize only verified and permitted professional particulars.
