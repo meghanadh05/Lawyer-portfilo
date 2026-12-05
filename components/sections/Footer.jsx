@@ -42,7 +42,7 @@ export default function Footer() {
   return <footer className="site-footer" ref={footerRef} data-scene="footer">
     <div className="footer-info">
       <div className="footer-brand">
-        <a href="#top" className="footer-text-logo" aria-label={`${SITE.name} home`}><span>Your</span><i>&amp;</i><span>Firm</span></a>
+        <a href="#top" className="footer-text-logo" aria-label={`${SITE.name} home`}><span>Lohith</span><i>&amp;</i><span>Law</span></a>
         <p>Professional information only. Not advertising or solicitation.</p>
       </div>
       <nav className="footer-column" aria-label="Footer navigation">
@@ -63,7 +63,7 @@ export default function Footer() {
       </div>
     </div>
 
-    <div className="footer-mark" ref={markRef} aria-hidden="true"><span className="footer-wordmark">Your Law Firm</span></div>
+    <div className="footer-mark" ref={markRef} aria-hidden="true"><span className="footer-wordmark">Lohith &amp; Law</span></div>
 
     <div className="footer-base">
       <span>© 2026 {SITE.name}</span>

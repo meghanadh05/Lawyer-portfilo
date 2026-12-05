@@ -16,7 +16,7 @@ import Preloader from '../components/preloader/Preloader'
 import '../components/preloader/preloader.css'
 
 export const metadata = {
-  title: 'Your Law Firm — Professional information',
+  title: 'Lohith & Law — Professional information',
   description: 'Professional particulars, areas of practice, and contact information.',
 }
 

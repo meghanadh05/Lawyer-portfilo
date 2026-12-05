@@ -189,7 +189,7 @@ export default function Preloader() {
     }
   }, [])
 
-  return <div className="preloader" ref={rootRef} role="status" aria-live="polite" aria-label="Loading the law firm portfolio">
+  return <div className="preloader" ref={rootRef} role="status" aria-live="polite" aria-label="Loading Lohith and Law">
     <button type="button" className="lp-skip">Skip</button>
     <div className="lp-cam">
       <div className="lp-rig">
@@ -199,8 +199,8 @@ export default function Preloader() {
           <div className="lp-slab" />
           <div className="lp-side lp-side-left" /><div className="lp-side lp-side-right" />
           <div className="lp-lid">
-            <div className="lp-face lp-front"><span className="lp-notch" /><div className="lp-screen"><span className="lp-law-emblem"><b aria-hidden="true">⚖</b><span>Your <i>&amp;</i> Firm</span><small>ADVOCATES &amp; LEGAL COUNSEL</small></span></div></div>
-            <div className="lp-face lp-back"><span className="lp-law-mark" aria-hidden="true"><b>⚖</b><small>YLF</small></span></div>
+            <div className="lp-face lp-front"><span className="lp-notch" /><div className="lp-screen"><span className="lp-law-emblem"><b aria-hidden="true">⚖</b><span>Lohith <i>&amp;</i> Law</span><small>ADVOCATES &amp; LEGAL COUNSEL</small></span></div></div>
+            <div className="lp-face lp-back"><span className="lp-law-mark" aria-hidden="true"><b>⚖</b><small>L&amp;L</small></span></div>
             <div className="lp-edge lp-edge-left" /><div className="lp-edge lp-edge-right" /><div className="lp-edge lp-edge-top" />
           </div>
         </div>

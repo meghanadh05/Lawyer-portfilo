@@ -49,3 +49,4 @@ The optional form sends submissions through Web3Forms. Before enabling it, revie
 
 - `main`: reusable template with no individual lawyer's details.
 - Client-specific branches customize only verified and permitted professional particulars.
+- `lohith-law`: Lohith & Law customization with the initial firm name, metadata, and contact email.

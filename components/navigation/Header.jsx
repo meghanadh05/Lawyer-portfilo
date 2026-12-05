@@ -42,7 +42,7 @@ function scrollToSection(event) {
 export default function Header() {
   const [open, setOpen] = useState(false)
   return <header className="site-header" id="site-header">
-    <a href="#top" className="brand brand-text" aria-label={`${SITE.name} home`}><span>Your</span><i>&amp;</i><span>Firm</span></a>
+    <a href="#top" className="brand brand-text" aria-label={`${SITE.name} home`}><span>Lohith</span><i>&amp;</i><span>Law</span></a>
     <button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}><span/><span/></button>
     <nav className={open ? 'nav-open' : ''} aria-label="Main navigation">
       {links.map(([label, href]) => <a key={href} href={href} onClick={(event) => { setOpen(false); scrollToSection(event) }}>{label}</a>)}
