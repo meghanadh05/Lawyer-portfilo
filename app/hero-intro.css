@@ -1,0 +1,10 @@
+/* Keep the hero covered until its entrance timeline starts after the laptop intro. */
+.journey-motion-ready .hero-topline,
+.journey-motion-ready .hero-title .reveal,
+.journey-motion-ready .hero-kicker,
+.journey-motion-ready .hero-copy,
+.journey-motion-ready .hero-actions,
+.journey-motion-ready .system-caption,
+.journey-motion-ready .scroll-prompt {
+  opacity: 0;
+}
