@@ -95,7 +95,7 @@ export default function Preloader() {
         speakers += `M${f(W * 0.018)} ${f(yy)}h${f(W * 0.03)}M${f(W * 0.952)} ${f(yy)}h${f(W * 0.03)}`
       }
       deck.setAttribute('viewBox', `0 0 ${f(W)} ${f(D)}`)
-      deck.innerHTML = `<path d="${roundedRect(9, 20, W - 18, D - 29, 12)}" stroke="#ffffff30" stroke-width="1.5"/><path d="${roundedRect(W * 0.16, 6, W * 0.68, 8, 4)}" stroke="#ffffff90" stroke-width="1.5"/><path d="${speakers}" stroke="#ffffff70" stroke-width="1.4"/><path d="${keys}" stroke="#ffffffb0" stroke-width="1.2"/><path d="${roundedRect(padX, padY, padW, padH, 8)}" stroke="#ffffffd0" stroke-width="1.6"/>`
+      deck.innerHTML = `<path d="${roundedRect(9, 20, W - 18, D - 29, 12)}" stroke="#FFFFFF30" stroke-width="1.5"/><path d="${roundedRect(W * 0.16, 6, W * 0.68, 8, 4)}" stroke="#FFFFFF90" stroke-width="1.5"/><path d="${speakers}" stroke="#FFFFFF70" stroke-width="1.4"/><path d="${keys}" stroke="#FFFFFFB0" stroke-width="1.2"/><path d="${roundedRect(padX, padY, padW, padH, 8)}" stroke="#FFFFFFD0" stroke-width="1.6"/>`
     }
 
     const layout = () => {
@@ -195,7 +195,7 @@ export default function Preloader() {
       <div className="lp-rig">
         <div className="lp-laptop">
           <div className="lp-floor" />
-          <div className="lp-deck-wrap"><div className="lp-deck"><svg className="lp-deck-art" fill="none" stroke="#fff" strokeLinejoin="round" strokeLinecap="round" preserveAspectRatio="none" /></div></div>
+          <div className="lp-deck-wrap"><div className="lp-deck"><svg className="lp-deck-art" fill="none" stroke="#FFFFFF" strokeLinejoin="round" strokeLinecap="round" preserveAspectRatio="none" /></div></div>
           <div className="lp-slab" />
           <div className="lp-side lp-side-left" /><div className="lp-side lp-side-right" />
           <div className="lp-lid">
