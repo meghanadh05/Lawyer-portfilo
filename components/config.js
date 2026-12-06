@@ -1,6 +1,8 @@
 // Site-wide settings. Replace the placeholder email before launch.
 export const SITE = {
   name: 'Lohith & Law',
+  // Wordmark shown in the header, footer, and intro: `${brand.first} & ${brand.last}`.
+  brand: { first: 'Lohith', last: 'Law', descriptor: 'Advocate · Professional information' },
   tagline: 'Professional information',
   email: 'contact@lohithandlaw.com',
   phone: '+91 00000 00000',

@@ -3,7 +3,7 @@
   --footer-ink:#FFFFFF;
   --footer-muted:#55524D;
   --footer-line:#111111;
-  --footer-ghost:#111111;
+  --footer-ghost:rgba(255,255,255,.055);
   --footer-glow:#1F6F6B;
   --footer-pad:clamp(20px,6.7vw,163px);
   position:relative;
@@ -21,10 +21,11 @@
   align-items:start;
 }
 .site-footer .footer-brand>a{display:inline-block;line-height:0}
-.site-footer .footer-text-logo{display:flex;align-items:baseline;gap:8px;color:var(--footer-ink);font:400 34px/1 var(--serif);line-height:1;white-space:nowrap}
-.site-footer .footer-text-logo i{color:var(--footer-muted);font-size:15px}
+.site-footer .footer-brand>.footer-text-logo{display:inline-flex;align-items:center;gap:12px;color:var(--footer-ink);font:400 34px/1 var(--serif);line-height:1;white-space:nowrap}
+.site-footer .footer-text-logo .advocate-mark{width:44px;height:44px}
+.site-footer .footer-text-logo i{color:#1F6F6B;font-size:.62em}
 .site-footer .footer-brand img{display:block;width:160px;height:auto;object-fit:contain}
-.site-footer .footer-brand p{max-width:24ch;margin:14px 0 0 10px;color:var(--footer-muted);font-size:17px;line-height:1.45}
+.site-footer .footer-brand p{max-width:24ch;margin:18px 0 0;color:var(--footer-muted);font-size:17px;line-height:1.45}
 .site-footer .footer-column h3{margin:0 0 16px;color:var(--footer-muted);font-size:14px;font-weight:500}
 .site-footer .footer-column ul{display:grid;gap:10px;margin:0;padding:0;list-style:none}
 .site-footer .footer-column a{
@@ -39,7 +40,8 @@
 .site-footer .footer-column li>span{color:var(--footer-ink);font-size:17px;font-weight:500}
 .site-footer .footer-mark{
   position:relative;
-  margin:0 calc(var(--footer-pad)*-.02);
+  margin:0;
+  overflow:hidden;
   text-align:center;
   user-select:none;
   --x:50%;
@@ -48,18 +50,23 @@
 }
 .site-footer .footer-mark .footer-wordmark{
   position:relative;
-  display:block;
-  padding-bottom:.12em;
+  display:inline-block;
+  padding:0 .02em .1em;
   color:var(--footer-ghost);
-  font-size:clamp(56px,21vw,590px);
+  font-size:clamp(56px,16vw,420px);
   font-weight:800;
-  line-height:.92;
-  letter-spacing:-.06em;
+  line-height:.9;
+  letter-spacing:-.05em;
   white-space:nowrap;
   background:radial-gradient(circle var(--r) at var(--x) var(--y),var(--footer-glow),rgba(31,111,107,0) 100%),linear-gradient(var(--footer-ghost),var(--footer-ghost));
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
+}
+.site-footer .footer-mark .footer-wordmark em{
+  font:italic 400 .82em/1 var(--serif);
+  letter-spacing:0;
+  margin:0 .06em 0 .02em;
 }
 .site-footer .footer-base{
   display:flex;

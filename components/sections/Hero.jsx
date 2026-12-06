@@ -1,8 +1,9 @@
+import { SITE } from '../config'
 
 export default function Hero() {
   return <section className="hero page-section" id="hero" data-scene="hero">
     <a className="hero-banner" href="#about">PROFESSIONAL INFORMATION <span>VIEW DETAILS ↓</span></a>
-    <div className="hero-topline"><span>ADVOCATE · PROFESSIONAL PROFILE</span><span className="hero-coordinate">LOHITH &amp; LAW / 001</span></div>
+    <div className="hero-topline"><span>ADVOCATE · PROFESSIONAL PROFILE</span><span className="hero-coordinate">{SITE.name.toUpperCase()} / 001</span></div>
     <div className="hero-content">
       <p className="hero-kicker reveal">Professional profile and contact particulars.</p>
       <h1 className="hero-title"><span className="reveal">Professional.</span><span className="reveal">Informational.</span><span className="reveal hero-accent">Straightforward.</span></h1>

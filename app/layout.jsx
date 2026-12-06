@@ -12,11 +12,12 @@ import './product-vision.css'
 import './typography.css'
 import './viewport.css'
 import './compliance.css'
+import { SITE } from '../components/config'
 import Preloader from '../components/preloader/Preloader'
 import '../components/preloader/preloader.css'
 
 export const metadata = {
-  title: 'Lohith & Law — Professional information',
+  title: `${SITE.name} — Professional information`,
   description: 'Professional particulars, areas of practice, and contact information.',
 }
 
