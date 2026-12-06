@@ -79,7 +79,7 @@ export default function Contact() {
               <label className="contact-field full"><span>General topic</span>
                 <select name="topic" required value={values.topic} onChange={updateValue}>
                   <option value="" disabled>Select a broad topic</option>
-                  {SITE.practiceAreas.map((area) => <option key={area} value={area}>{area}</option>)}
+                  {SITE.practiceAreas.map((area, index) => <option key={`${area}-${index}`} value={area}>{area}</option>)}
                   <option value="Other general enquiry">Other general enquiry</option>
                 </select>
               </label>
