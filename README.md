@@ -22,6 +22,18 @@ npm run build
 - Review every area-of-practice and contact statement before publishing.
 - Use only licensed imagery and fonts and obtain consent for identifiable professional photographs.
 
+## Visual system
+
+The portfolio uses only this modern monochrome palette:
+
+- `#111111` — charcoal
+- `#FFFFFF` — white
+- `#E7E4DF` — warm light neutral
+- `#1F6F6B` — teal accent
+- `#55524D` — muted dark neutral
+
+Alpha variants of these colors are allowed for borders, overlays, and shadows. Do not add another base color or full-color imagery. Run `npm run palette:check` before committing; use `npm run palette:fix` to normalize accidental color additions.
+
 ## General-enquiry form
 
 The optional form sends submissions through Web3Forms. Before enabling it, review the provider, update the privacy notice, set and enforce a retention period, and confirm the deployment's data flows. Then create an access key, copy `.env.example` to `.env.local`, and set `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`.
