@@ -236,8 +236,15 @@
 .hero-kicker,.hero-copy{color:var(--t2)}
 .hero{background:radial-gradient(ellipse 50% 55% at 76% 46%,rgba(255,255,255,.16),transparent 62%),linear-gradient(90deg,#111111 0%,rgba(17,17,17,.92) 34%,rgba(17,17,17,.2) 72%,rgba(17,17,17,.04) 100%)}
 .brand-logo{display:block;width:108px;height:26px;object-fit:cover}
-.brand-text{gap:7px;color:#FFFFFF;font:400 24px/1 var(--serif);letter-spacing:.01em;white-space:nowrap}
-.brand-text i{color:#55524D;font-size:12px}
+.brand-text{gap:10px;color:#FFFFFF;font:400 24px/1 var(--serif);letter-spacing:.01em;white-space:nowrap}
+.brand-text i{color:#1F6F6B;font-size:.62em}
+.brand-name{display:inline-flex;align-items:baseline;gap:.3em}
+.advocate-mark{flex:none;width:34px;height:34px;overflow:visible}
+.advocate-mark .am-ring{stroke:#1F6F6B;stroke-width:1.4}
+.advocate-mark .am-robe,.advocate-mark .am-lapel{stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.advocate-mark .am-band{fill:currentColor}
+.brand-text:hover .am-ring,.footer-text-logo:hover .am-ring{stroke:currentColor;transition:stroke .3s}
+@media(max-width:680px){.brand-text{font-size:21px;gap:8px}.brand-text .advocate-mark{width:29px;height:29px}}
 .footer-brand .brand-logo{width:141px;height:34px}
 .site-header.header-glass{background:rgba(17,17,17,.78)}
 .process{background:linear-gradient(90deg,rgba(17,17,17,.95),rgba(17,17,17,.8) 55%,rgba(17,17,17,.5))}

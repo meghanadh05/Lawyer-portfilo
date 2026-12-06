@@ -66,18 +66,18 @@ export default function Contact() {
         </aside>
 
         <div className={`contact-panel${sent ? ' sent' : ''}`}>
-          {!sent && <form onSubmit={submit} onChange={updateValue}>
+          {!sent && <form onSubmit={submit}>
             <h3>Send a general enquiry.</h3>
 
             <fieldset>
               <legend>Your contact details</legend>
-              <label className="contact-field full"><span>Your name</span><input name="name" required autoComplete="name" value={values.name} placeholder="Name" /></label>
+              <label className="contact-field full"><span>Your name</span><input name="name" required autoComplete="name" value={values.name} onChange={updateValue} placeholder="Name" /></label>
               <div className="contact-row">
-                <label className="contact-field"><span>Email</span><input name="email" type="email" required autoComplete="email" value={values.email} placeholder="you@example.com" /></label>
-                <label className="contact-field"><span>Phone (optional)</span><input name="phone" type="tel" autoComplete="tel" value={values.phone} placeholder="Phone number" /></label>
+                <label className="contact-field"><span>Email</span><input name="email" type="email" required autoComplete="email" value={values.email} onChange={updateValue} placeholder="you@example.com" /></label>
+                <label className="contact-field"><span>Phone (optional)</span><input name="phone" type="tel" autoComplete="tel" value={values.phone} onChange={updateValue} placeholder="Phone number" /></label>
               </div>
               <label className="contact-field full"><span>General topic</span>
-                <select name="topic" required value={values.topic}>
+                <select name="topic" required value={values.topic} onChange={updateValue}>
                   <option value="" disabled>Select a broad topic</option>
                   {SITE.practiceAreas.map((area) => <option key={area} value={area}>{area}</option>)}
                   <option value="Other general enquiry">Other general enquiry</option>
@@ -86,7 +86,7 @@ export default function Contact() {
             </fieldset>
 
             <label className="contact-consent">
-              <input name="consent" type="checkbox" required checked={values.consent} />
+              <input name="consent" type="checkbox" required checked={values.consent} onChange={updateValue} />
               <span>I consent to the use of my name and contact details only to respond to this general enquiry. I have read the <Link href="/privacy/">privacy notice</Link>.</span>
             </label>
 

@@ -18,7 +18,7 @@ npm run build
 ## Customize the template
 
 - Update only permitted professional particulars in `components/config.js`.
-- Replace the placeholder wordmarks in the header, footer, and preloader.
+- Set `SITE.name` and `SITE.brand` (`first`, `last`, `descriptor`) in `components/config.js`. The header, footer wordmark, intro animation, and page title all read from it, so a client branch normally changes only `config.js`.
 - Review every area-of-practice and contact statement before publishing.
 - Use only licensed imagery and fonts and obtain consent for identifiable professional photographs.
 
